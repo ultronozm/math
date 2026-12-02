@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: ultronozm/tex-site@v1.0.0-rc.1
+      - uses: ultronozm/tex-site@v1
         with:
           rebuild-all: ${{ inputs.rebuild_all || false }}
           force: ${{ inputs.force || '' }}
