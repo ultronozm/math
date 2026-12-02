@@ -1,0 +1,37 @@
+name: Publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      rebuild_all:
+        description: Rebuild all notes.
+        type: boolean
+        default: false
+      force:
+        description: Space-separated notes to rebuild.
+        type: string
+        default: ''
+      deploy_branch:
+        description: Branch for the generated snapshot.
+        type: string
+        default: deploy
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tex-site-${{ inputs.deploy_branch || 'deploy' }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ultronozm/tex-site@v1.0.0-rc.1
+        with:
+          rebuild-all: ${{ inputs.rebuild_all || false }}
+          force: ${{ inputs.force || '' }}
+          deploy-branch: ${{ inputs.deploy_branch || 'deploy' }}

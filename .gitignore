@@ -26,3 +26,8 @@ _region_.*
 /test-basic.tex
 /test.json
 /test.txt
+
+# tex-site local preview
+/_site/
+/.tex-site-preview*
+/tex-site/
