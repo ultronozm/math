@@ -1,0 +1,343 @@
+{
+  "configSha256": "9b5230356ac943d8ecab6ee573be1c7843d384f73601152f618cfc508bbcc425",
+  "defaultCssSha256": "cf7fba71a4a06861fb262b7ac1be010d595a16abf0032da8dc264bdb30e9de79",
+  "documents": [
+    "2023-introduction-to-zeta-and-l-functions.tex",
+    "20230331T100654--haseo-ki-l4-bound.tex",
+    "20230522T150333__microlocal-localized-vectors.tex",
+    "20230522T164247__kuznetsov-for-analytic-newvector-families.tex",
+    "20230522T174726__shrinking-archimedean-families-second-moment-gl2.tex",
+    "20230522T190340__pgl2-spectral-aspect-subconvexity_expository.tex",
+    "20230523T130721__my-cool-math-note.tex",
+    "20230524T094424__exercises-localized-vectors.tex",
+    "20230528T213149__microlocal-algebraic-exercises.tex",
+    "20230529T040944__mfo2322a-plan.tex",
+    "20230605T102114__epfl-conference-arstafant.tex",
+    "20230612T124951__i-dont-know-trial-okay.tex",
+    "20230612T125037__whatever-pals.tex",
+    "20230614T131043__bike-helmet-on-the-desk.tex",
+    "20230614T131127__rings-of-differential-operators-blue-book-on-the-desk.tex",
+    "20230907T142550--generating-functions-asymptotics.tex",
+    "20230907T143130--fourier-and-mellin-transforms.tex",
+    "20230907T143521--complex-analysis-preliminaries.tex",
+    "20230907T144219--bernoulli-numbers-euler-maclaurin.tex",
+    "20230907T161723--poisson-summation.tex",
+    "20230919T144827--discrete-fourier-transform.tex",
+    "20230925T103034--clay-math-oxford.tex",
+    "20231016T142747--definition-of-some-character-sums.tex",
+    "20240129T092600--aim-dinakar-workshop.tex",
+    "20240305T132615--universal-enveloping-algebra.tex",
+    "20240306T170320--large-values-p-adic-whittaker-function-gl2.tex",
+    "20240308T151221--fall-2016-lie-groups__course.tex",
+    "20240308T172815--sugita-delbourgo-fox-coherent-state-minimization.tex",
+    "20240311T164944--notes-on-lattices-automorphic-forms-constant-terms__course.tex",
+    "20240311T165141--spring-2019-lie-group-representations__course.tex",
+    "20240513T141711--nordentoft-au-seminar.tex",
+    "20240902T121422--cirm-subconvexity.tex",
+    "20240906T090528--cirm-saha-schmidt.tex",
+    "20240909T093140--cirm-conference.tex",
+    "20241002T102033--clay-conference.tex",
+    "20241004T093059--clay-workshop-langlands.tex",
+    "20241128T090219--n-cubed-kiel.tex",
+    "20250204T151930--rene-pfitscher-siegel-transforms.tex",
+    "20250205T131616--aritra-ghosh-rankin-selberg-degree-4.tex",
+    "20250205T171150--some-geometric-voronoi-discussion.tex",
+    "20250428T090243--bonn-next-horizon.tex",
+    "20250617T114452--prime-number-theorem-and-zero-free-regions.tex",
+    "20250804T091631--aarhus-summer-school.tex",
+    "20250811T092028--aarhus-automorphic-forms-conference.tex",
+    "20261020T163023--siegel-zeros.tex",
+    "dimension.tex",
+    "p-squared.tex",
+    "standard.tex",
+    "var-quat-3-submitted.tex"
+  ],
+  "elispSha256": {},
+  "engineSha256": "095f9d6343abb31c37efbc1f6e3d2ec1023eaab8136d63efe3e2eae919f9978f",
+  "engineVersion": "1.0.0",
+  "failedDocuments": [],
+  "inputs": {
+    "2023-introduction-to-zeta-and-l-functions.tex": [
+      "2023-introduction-to-zeta-and-l-functions.tex",
+      "20230907T142550--generating-functions-asymptotics.tex",
+      "20230907T143130--fourier-and-mellin-transforms.tex",
+      "20230907T143521--complex-analysis-preliminaries.tex",
+      "20230907T144219--bernoulli-numbers-euler-maclaurin.tex",
+      "20230919T144827--discrete-fourier-transform.tex",
+      "common.tex"
+    ],
+    "20230331T100654--haseo-ki-l4-bound.tex": [
+      "20230331T100654--haseo-ki-l4-bound.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230522T150333__microlocal-localized-vectors.tex": [
+      "20230522T150333__microlocal-localized-vectors.tex",
+      "common.tex",
+      "refs.bib",
+      "standard.tex",
+      "var-quat-3-submitted.tex"
+    ],
+    "20230522T164247__kuznetsov-for-analytic-newvector-families.tex": [
+      "20230522T164247__kuznetsov-for-analytic-newvector-families.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230522T174726__shrinking-archimedean-families-second-moment-gl2.tex": [
+      "20230522T174726__shrinking-archimedean-families-second-moment-gl2.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230522T190340__pgl2-spectral-aspect-subconvexity_expository.tex": [
+      "20230522T150333__microlocal-localized-vectors.tex",
+      "20230522T174726__shrinking-archimedean-families-second-moment-gl2.tex",
+      "20230522T190340__pgl2-spectral-aspect-subconvexity_expository.tex",
+      "20230524T094424__exercises-localized-vectors.tex",
+      "common.tex",
+      "refs.bib",
+      "standard.tex",
+      "var-quat-3-submitted.tex"
+    ],
+    "20230523T130721__my-cool-math-note.tex": [
+      "20230523T130721__my-cool-math-note.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230524T094424__exercises-localized-vectors.tex": [
+      "20230522T150333__microlocal-localized-vectors.tex",
+      "20230522T190340__pgl2-spectral-aspect-subconvexity_expository.tex",
+      "20230524T094424__exercises-localized-vectors.tex",
+      "common.tex",
+      "refs.bib",
+      "standard.tex",
+      "var-quat-3-submitted.tex"
+    ],
+    "20230528T213149__microlocal-algebraic-exercises.tex": [
+      "20230528T213149__microlocal-algebraic-exercises.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230529T040944__mfo2322a-plan.tex": [
+      "20230524T094424__exercises-localized-vectors.tex",
+      "20230528T213149__microlocal-algebraic-exercises.tex",
+      "20230529T040944__mfo2322a-plan.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230605T102114__epfl-conference-arstafant.tex": [
+      "20230605T102114__epfl-conference-arstafant.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230612T124951__i-dont-know-trial-okay.tex": [
+      "20230612T124951__i-dont-know-trial-okay.tex",
+      "20230612T125037__whatever-pals.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230612T125037__whatever-pals.tex": [
+      "20230612T124951__i-dont-know-trial-okay.tex",
+      "20230612T125037__whatever-pals.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230614T131043__bike-helmet-on-the-desk.tex": [
+      "20230614T131043__bike-helmet-on-the-desk.tex",
+      "20230614T131127__rings-of-differential-operators-blue-book-on-the-desk.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230614T131127__rings-of-differential-operators-blue-book-on-the-desk.tex": [
+      "20230614T131127__rings-of-differential-operators-blue-book-on-the-desk.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230907T142550--generating-functions-asymptotics.tex": [
+      "2023-introduction-to-zeta-and-l-functions.tex",
+      "20230907T142550--generating-functions-asymptotics.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230907T143130--fourier-and-mellin-transforms.tex": [
+      "2023-introduction-to-zeta-and-l-functions.tex",
+      "20230907T142550--generating-functions-asymptotics.tex",
+      "20230907T143130--fourier-and-mellin-transforms.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230907T143521--complex-analysis-preliminaries.tex": [
+      "2023-introduction-to-zeta-and-l-functions.tex",
+      "20230907T143521--complex-analysis-preliminaries.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230907T144219--bernoulli-numbers-euler-maclaurin.tex": [
+      "2023-introduction-to-zeta-and-l-functions.tex",
+      "20230907T142550--generating-functions-asymptotics.tex",
+      "20230907T144219--bernoulli-numbers-euler-maclaurin.tex",
+      "20230907T161723--poisson-summation.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230907T161723--poisson-summation.tex": [
+      "2023-introduction-to-zeta-and-l-functions.tex",
+      "20230907T144219--bernoulli-numbers-euler-maclaurin.tex",
+      "20230907T161723--poisson-summation.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20230919T144827--discrete-fourier-transform.tex": [
+      "20230919T144827--discrete-fourier-transform.tex"
+    ],
+    "20230925T103034--clay-math-oxford.tex": [
+      "20230925T103034--clay-math-oxford.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20231016T142747--definition-of-some-character-sums.tex": [
+      "20231016T142747--definition-of-some-character-sums.tex",
+      "common.tex"
+    ],
+    "20240129T092600--aim-dinakar-workshop.tex": [
+      "20240129T092600--aim-dinakar-workshop.tex",
+      "common.tex",
+      "exponent-all-2.png",
+      "refs.bib"
+    ],
+    "20240305T132615--universal-enveloping-algebra.tex": [
+      "20240305T132615--universal-enveloping-algebra.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240306T170320--large-values-p-adic-whittaker-function-gl2.tex": [
+      "20240306T170320--large-values-p-adic-whittaker-function-gl2.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240308T151221--fall-2016-lie-groups__course.tex": [
+      "20240308T151221--fall-2016-lie-groups__course.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240308T172815--sugita-delbourgo-fox-coherent-state-minimization.tex": [
+      "20240308T172815--sugita-delbourgo-fox-coherent-state-minimization.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240311T164944--notes-on-lattices-automorphic-forms-constant-terms__course.tex": [
+      "20240311T164944--notes-on-lattices-automorphic-forms-constant-terms__course.tex",
+      "common.tex",
+      "map-A-SL3.png",
+      "refs.bib"
+    ],
+    "20240311T165141--spring-2019-lie-group-representations__course.tex": [
+      "20240311T165141--spring-2019-lie-group-representations__course.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240513T141711--nordentoft-au-seminar.tex": [
+      "20240513T141711--nordentoft-au-seminar.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240902T121422--cirm-subconvexity.tex": [
+      "20240902T121422--cirm-subconvexity.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240906T090528--cirm-saha-schmidt.tex": [
+      "20240906T090528--cirm-saha-schmidt.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20240909T093140--cirm-conference.tex": [
+      "20240909T093140--cirm-conference.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20241002T102033--clay-conference.tex": [
+      "20241002T102033--clay-conference.tex",
+      "common.tex",
+      "fund-domain.png",
+      "refs.bib"
+    ],
+    "20241004T093059--clay-workshop-langlands.tex": [
+      "20241004T093059--clay-workshop-langlands.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20241128T090219--n-cubed-kiel.tex": [
+      "20241128T090219--n-cubed-kiel.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20250204T151930--rene-pfitscher-siegel-transforms.tex": [
+      "20250204T151930--rene-pfitscher-siegel-transforms.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20250205T131616--aritra-ghosh-rankin-selberg-degree-4.tex": [
+      "20250205T131616--aritra-ghosh-rankin-selberg-degree-4.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20250205T171150--some-geometric-voronoi-discussion.tex": [
+      "20250205T171150--some-geometric-voronoi-discussion.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20250428T090243--bonn-next-horizon.tex": [
+      "20250428T090243--bonn-next-horizon.tex",
+      "common.tex",
+      "images/img_20250428_145247.png",
+      "images/img_20250428_151924.png",
+      "images/img_20250430_151008.png",
+      "images/img_20250430_151218.png",
+      "images/img_20250430_153653.png"
+    ],
+    "20250617T114452--prime-number-theorem-and-zero-free-regions.tex": [
+      "20250617T114452--prime-number-theorem-and-zero-free-regions.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20250804T091631--aarhus-summer-school.tex": [
+      "20250804T091631--aarhus-summer-school.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "20250811T092028--aarhus-automorphic-forms-conference.tex": [
+      "20250811T092028--aarhus-automorphic-forms-conference.tex",
+      "common.tex",
+      "images/img_20250813_094513.png",
+      "images/img_20250815_092849.png",
+      "images/img_20250815_093058.png",
+      "images/img_20250815_093455.png",
+      "images/img_20250815_094533.png",
+      "refs.bib"
+    ],
+    "20261020T163023--siegel-zeros.tex": [
+      "20261020T163023--siegel-zeros.tex",
+      "common.tex",
+      "refs.bib"
+    ],
+    "dimension.tex": [
+      "common.tex",
+      "dimension.tex"
+    ],
+    "p-squared.tex": [
+      "p-squared.tex",
+      "refs.bib"
+    ],
+    "standard.tex": [
+      "refs.bib",
+      "standard-body.tex",
+      "standard.tex"
+    ],
+    "var-quat-3-submitted.tex": [
+      "refs.bib",
+      "var-quat-3-submitted.tex"
+    ]
+  },
+  "modules": [],
+  "sourceCommit": "6413743ef3294a63da3c9d4032614cb540644bf9"
+}
